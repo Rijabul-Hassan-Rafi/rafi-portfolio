@@ -298,3 +298,57 @@
     color: #00aaff;
     font-size: 17px;
 }
+
+
+/* CONTACT TEXT VISIBILITY IMPROVEMENT */
+
+/* Main Heading */
+.contact-heading strong {
+    color: #FFFFFF !important;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* Subtitle */
+.contact-heading small {
+    color: #C5D9EE !important;
+}
+
+/* Contact Option Labels */
+.contact-action small {
+    color: #80D8FF !important;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Phone Numbers */
+.contact-action strong {
+    color: #FFFFFF !important;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+/* Arrow Icon */
+.contact-action b {
+    color: #00C2FF !important;
+}
+
+/* Contact Box Background */
+.contact-combined {
+    background: #14243A;
+    border: 1px solid #31506F;
+}
+
+/* Contact Option Background */
+.contact-action {
+    background: #1C3049;
+    border: 1px solid #365575;
+}
+
+/* Hover Effect */
+.contact-action:hover {
+    background: #254565;
+    border-color: #00A8FF;
+}
+
