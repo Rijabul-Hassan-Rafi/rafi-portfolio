@@ -18,28 +18,54 @@ document.querySelectorAll("#navLinks a").forEach((link) => {
 document.getElementById("year").textContent = new Date().getFullYear();
 
 
-/* ===== Automatic Profile Image Slider ===== */
+
+/* ===== Automatic Profile Image Slider + Dots ===== */
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    const profileSlides = document.querySelectorAll(
+    const slides = document.querySelectorAll(
         ".profile-slider .slide"
     );
 
+    const dots = document.querySelectorAll(
+        ".profile-slider .dot"
+    );
+
     let currentSlide = 0;
+    let slideInterval;
 
-    if (profileSlides.length > 1) {
+    function showSlide(index) {
 
-        setInterval(function () {
+        slides.forEach(slide => slide.classList.remove("active"));
+        dots.forEach(dot => dot.classList.remove("active"));
 
-            profileSlides[currentSlide].classList.remove("active");
+        currentSlide = index;
 
-            currentSlide = (currentSlide + 1) % profileSlides.length;
+        slides[currentSlide].classList.add("active");
+        dots[currentSlide].classList.add("active");
+    }
 
-            profileSlides[currentSlide].classList.add("active");
+    function nextSlide() {
+        let next = (currentSlide + 1) % slides.length;
+        showSlide(next);
+    }
 
-        }, 3000);
+    function startSlider() {
+        clearInterval(slideInterval);
+        slideInterval = setInterval(nextSlide, 3000);
+    }
 
+    if (slides.length > 0 && dots.length === slides.length) {
+
+        dots.forEach((dot, index) => {
+            dot.addEventListener("click", function () {
+                showSlide(index);
+                startSlider();
+            });
+        });
+
+        showSlide(0);
+        startSlider();
     }
 
 });
