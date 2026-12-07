@@ -65,28 +65,45 @@
   color: #60a5fa;
 }
 
+
 /* WhatsApp Floating Live Chat */
 .whatsapp-float {
   position: fixed;
-  width: 65px;
-  height: 65px;
-  bottom: 25px;
   right: 25px;
+  bottom: 25px;
+  z-index: 99999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 12px 17px;
   background: #25D366;
   color: #ffffff;
-  border-radius: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  font-size: 38px;
+
+  border-radius: 50px;
   text-decoration: none;
-  z-index: 99999;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+
+  box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
   animation: whatsappPulse 1.5s infinite;
   transition: transform 0.3s ease;
 }
 
+.whatsapp-float i {
+  font-size: 25px;
+}
+
+.whatsapp-float span {
+  font-size: 12px;
+  letter-spacing: 0.3px;
+}
+
 .whatsapp-float:hover {
-  transform: scale(1.12);
+  transform: translateY(-4px) scale(1.04);
   background: #1ebe5d;
 }
 
@@ -94,11 +111,9 @@
   0% {
     box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
   }
-
   70% {
-    box-shadow: 0 0 0 18px rgba(37, 211, 102, 0);
+    box-shadow: 0 0 0 13px rgba(37, 211, 102, 0);
   }
-
   100% {
     box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
   }
@@ -106,11 +121,9 @@
 
 @media (max-width: 600px) {
   .whatsapp-float {
-    width: 58px;
-    height: 58px;
-    right: 18px;
+    right: 16px;
     bottom: 18px;
-    font-size: 34px;
+    padding: 11px 14px;
   }
 }
 
@@ -119,4 +132,3 @@
     animation: none;
   }
 }
-
