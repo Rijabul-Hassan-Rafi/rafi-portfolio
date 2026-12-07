@@ -203,3 +203,10 @@
     box-shadow: 0 0 10px rgba(0, 170, 255, 0.6);
 }
 
+.floating-card {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    margin: 20px auto 0;
+    width: fit-content;
+}
