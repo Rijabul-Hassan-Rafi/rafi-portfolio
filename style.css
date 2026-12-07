@@ -210,3 +210,91 @@
     margin: 20px auto 0;
     width: fit-content;
 }
+
+
+/* COMBINED CONTACT BOX */
+
+.contact-combined {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 22px;
+    border-radius: 18px;
+    width: 100%;
+}
+
+.contact-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact-heading .contact-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: rgba(0, 170, 255, 0.12);
+    font-size: 21px;
+}
+
+.contact-heading div,
+.contact-action div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.contact-heading strong {
+    color: #fff;
+    font-size: 16px;
+}
+
+.contact-heading small,
+.contact-action small {
+    color: #9caec5;
+    font-size: 11px;
+}
+
+.contact-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-action {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    border-radius: 12px;
+    background: rgba(0, 170, 255, 0.07);
+    border: 1px solid rgba(0, 170, 255, 0.15);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.contact-action:hover {
+    background: rgba(0, 170, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.contact-action > span {
+    font-size: 20px;
+}
+
+.contact-action div {
+    flex: 1;
+}
+
+.contact-action strong {
+    color: #fff;
+    font-size: 13px;
+}
+
+.contact-action b {
+    color: #00aaff;
+    font-size: 17px;
+}
